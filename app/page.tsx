@@ -2,14 +2,11 @@ import LeadForm from "./lead-form";
 import Image from "next/image";
 import ProductCatalog from "./product-catalog";
 
-//"min-h-screen bg-[#B7B7B7] text-[#111111]"
-
 export default function Home() {
   const whatsapp = "https://wa.me/5592982746580";
 
   return (
-    <main className="min-h-screen bg-[#B7B7B7] text-[#111111]"
-    >
+    <main className="min-h-screen bg-[#B7B7B7] text-[#111111]">
       <header className="relative z-20 flex items-center justify-between border-b border-[#BFE9FF]/60 bg-[#B7B7B7] px-6 py-5 md:px-16">
         <a href="#" aria-label="Kaori, início" className="font-serif text-3xl font-semibold tracking-[0.2em]">
           <span className="text-[#111111]">K</span><span className="text-[#BFE9FF]">A</span><span className="text-[#BFE9FF]">O</span><span className="text-[#111111]">R</span><span className="text-[#BFE9FF]">I</span>
@@ -27,7 +24,7 @@ export default function Home() {
             Presentes com personalidade
           </p>
           <h1 className="font-serif text-4xl font-semibold leading-tight text-white md:text-7xl">
-            TESTE KAORI 2026 <span className="italic text-[#BFE9FF]">simples.</span>
+            Porque ser extraordinário é ser<span className="italic text-[#BFE9FF]">simples.</span>
           </h1>
           <p className="mt-7 max-w-2xl text-base leading-8 text-white/90 md:text-xl">
             Buquês criativos para transformar sentimentos em presentes inesquecíveis.
